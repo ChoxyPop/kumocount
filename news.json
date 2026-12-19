@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "updatedAt": "2026-12-19T03:30:54-03:00",
+  "updatedAt": "2026-12-19T03:33:18-03:00",
   "posts": [
     {
       "id": "kumocount-google-signin-notice",
@@ -10,7 +10,7 @@
       "summary": "Estamos trabajando en una corrección para el inicio de sesión con Google en la versión 1.2.0.",
       "body": "¡Hola!\n\nDetectamos un problema temporal con el inicio de sesión de Google (algunos usuarios ven un error de cancelación al intentar conectar su cuenta).\n\nYa estamos trabajando en solucionarlo para la próxima actualización. Mientras tanto, podés usar KumoCount con normalidad y cuidar tus eventos exportando copias de seguridad locales desde el menú de respaldo en formato TXT o .kumocount.\n\n¡Gracias por probar la app y por tu paciencia!",
       "image": "https://raw.githubusercontent.com/choxypop/kumocount/main/img/news-kumocount-google-signin-notice-mxu1fx6w.png",
-      "publishedAt": "2026-12-18T22:15:00-03:00",
+      "publishedAt": "2026-12-18T22:18:00-03:00",
       "pinned": true,
       "cta": {
         "label": "Visitar sitio",
