@@ -1,7 +1,22 @@
 {
-  "version": "1.0.0",
-  "updatedAt": "2026-12-17T19:31:00-03:00",
+  "version": "1.2.0",
+  "updatedAt": "2026-12-18T21:21:00-03:00",
   "posts": [
+    {
+      "id": "kumocount-1-2-0-update",
+      "type": "update",
+      "badge": "Actualización",
+      "title": "KumoCount 1.2.0 ya está aquí",
+      "summary": "Mejoras en Google Drive, nuevo ícono de notificaciones, respaldos en TXT y mejor rendimiento.",
+      "body": "¡Ya llegó la versión 1.2.0 de KumoCount!\n\nEstas son las novedades principales:\n• Inicio de sesión con Google y sincronización con Google Drive más estables.\n• Nuevo ícono de notificaciones de la app.\n• Optimización general en los eventos en pantalla y en las animaciones de bienvenida.\n• Pequeño rediseño de la pantalla de carga.\n• Exportación e importación de respaldos en formato TXT.\n\nTambién incluimos los ajustes recientes de 1.1.0, con el color de carga unificado y menos destellos al abrir la app.",
+      "image": null,
+      "publishedAt": "2026-12-18T21:21:00-03:00",
+      "pinned": true,
+      "cta": {
+        "label": "Visitar sitio",
+        "url": "https://kumocount.choxypop.com/"
+      }
+    },
     {
       "id": "kumocount-1-0-0-launch",
       "type": "update",
@@ -11,7 +26,7 @@
       "body": "¡Bienvenidos a KumoCount!\n\nYa puedes crear y seguir tus cuentas regresivas, configurar recordatorios locales, compartir tarjetas de tus eventos y respaldar tus datos en Google Drive.\n\nDesde esta sección te avisaremos sobre próximas actualizaciones y nuevos proyectos de ChoxyPop Team.",
       "image": null,
       "publishedAt": "2026-12-17T13:32:00-03:00",
-      "pinned": true,
+      "pinned": false,
       "cta": {
         "label": "Visitar sitio",
         "url": "https://kumocount.choxypop.com/"
