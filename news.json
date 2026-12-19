@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "updatedAt": "2026-12-19T03:33:18-03:00",
+  "updatedAt": "2026-12-19T03:37:56-03:00",
   "posts": [
     {
       "id": "kumocount-google-signin-notice",
@@ -10,7 +10,7 @@
       "summary": "Estamos trabajando en una corrección para el inicio de sesión con Google en la versión 1.2.0.",
       "body": "¡Hola!\n\nDetectamos un problema temporal con el inicio de sesión de Google (algunos usuarios ven un error de cancelación al intentar conectar su cuenta).\n\nYa estamos trabajando en solucionarlo para la próxima actualización. Mientras tanto, podés usar KumoCount con normalidad y cuidar tus eventos exportando copias de seguridad locales desde el menú de respaldo en formato TXT o .kumocount.\n\n¡Gracias por probar la app y por tu paciencia!",
       "image": "https://raw.githubusercontent.com/choxypop/kumocount/main/img/news-kumocount-google-signin-notice-mxu1fx6w.png",
-      "publishedAt": "2026-12-18T22:18:00-03:00",
+      "publishedAt": "2026-12-18T22:20:00-03:00",
       "pinned": true,
       "cta": {
         "label": "Visitar sitio",
@@ -24,7 +24,7 @@
       "title": "KumoCount 1.2.0 ya está aquí",
       "summary": "Mejoras en Google Drive, nuevo ícono de notificaciones, respaldos en TXT y mejor rendimiento.",
       "body": "¡Ya llegó la versión 1.2.0 de KumoCount!\n\nEstas son las novedades principales:\n• Inicio de sesión con Google y sincronización con Google Drive más estables.\n• Nuevo ícono de notificaciones de la app.\n• Optimización general en los eventos en pantalla y en las animaciones de bienvenida.\n• Pequeño rediseño de la pantalla de carga.\n• Exportación e importación de respaldos en formato TXT.\n\nTambién incluimos los ajustes recientes de 1.1.0, con el color de carga unificado y menos destellos al abrir la app.",
-      "image": null,
+      "image": "https://raw.githubusercontent.com/choxypop/kumocount/main/img/news-kumocount-1-2-0-update-mxu1nowx.png",
       "publishedAt": "2026-12-18T21:21:00-03:00",
       "pinned": true,
       "cta": {
@@ -39,7 +39,7 @@
       "title": "¡Llegó KumoCount!",
       "summary": "Ya está disponible KumoCount para organizar tus cuentas regresivas y eventos desde Android.",
       "body": "¡Bienvenidos a KumoCount!\n\nYa puedes crear y seguir tus cuentas regresivas, configurar recordatorios locales, compartir tarjetas de tus eventos y respaldar tus datos en Google Drive.\n\nDesde esta sección te avisaremos sobre próximas actualizaciones y nuevos proyectos de ChoxyPop Team.",
-      "image": null,
+      "image": "https://raw.githubusercontent.com/choxypop/kumocount/main/img/news-kumocount-1-0-0-launch-mxu1onwe.png",
       "publishedAt": "2026-12-17T13:32:00-03:00",
       "pinned": false,
       "cta": {
