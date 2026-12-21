@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "updatedAt": "2026-12-19T03:37:56-03:00",
+  "version": "1.3.0",
+  "updatedAt": "2026-12-21T01:06:54-03:00",
   "posts": [
     {
       "id": "kumocount-google-signin-notice",
@@ -11,7 +11,7 @@
       "body": "¡Hola!\n\nDetectamos un problema temporal con el inicio de sesión de Google (algunos usuarios ven un error de cancelación al intentar conectar su cuenta).\n\nYa estamos trabajando en solucionarlo para la próxima actualización. Mientras tanto, podés usar KumoCount con normalidad y cuidar tus eventos exportando copias de seguridad locales desde el menú de respaldo en formato TXT o .kumocount.\n\n¡Gracias por probar la app y por tu paciencia!",
       "image": "https://raw.githubusercontent.com/choxypop/kumocount/main/img/news-kumocount-google-signin-notice-mxu1fx6w.png",
       "publishedAt": "2026-12-18T22:20:00-03:00",
-      "pinned": true,
+      "pinned": false,
       "cta": {
         "label": "Visitar sitio",
         "url": "https://kumocount.choxypop.com/"
@@ -26,7 +26,7 @@
       "body": "¡Ya llegó la versión 1.2.0 de KumoCount!\n\nEstas son las novedades principales:\n• Inicio de sesión con Google y sincronización con Google Drive más estables.\n• Nuevo ícono de notificaciones de la app.\n• Optimización general en los eventos en pantalla y en las animaciones de bienvenida.\n• Pequeño rediseño de la pantalla de carga.\n• Exportación e importación de respaldos en formato TXT.\n\nTambién incluimos los ajustes recientes de 1.1.0, con el color de carga unificado y menos destellos al abrir la app.",
       "image": "https://raw.githubusercontent.com/choxypop/kumocount/main/img/news-kumocount-1-2-0-update-mxu1nowx.png",
       "publishedAt": "2026-12-18T21:21:00-03:00",
-      "pinned": true,
+      "pinned": false,
       "cta": {
         "label": "Visitar sitio",
         "url": "https://kumocount.choxypop.com/"
@@ -42,6 +42,21 @@
       "image": "https://raw.githubusercontent.com/choxypop/kumocount/main/img/news-kumocount-1-0-0-launch-mxu1onwe.png",
       "publishedAt": "2026-12-17T13:32:00-03:00",
       "pinned": false,
+      "cta": {
+        "label": "Visitar sitio",
+        "url": "https://kumocount.choxypop.com/"
+      }
+    },
+    {
+      "id": "kumocount-1-3-0-google-drive-listo-y-mas",
+      "type": "update",
+      "badge": "Actualización",
+      "title": "KumoCount 1.3.0: Google Drive listo y más",
+      "summary": "Ya podés iniciar sesión con Google sin fallos, importar .ics, duplicar eventos y compartir códigos (1.3.0+).",
+      "body": "Google Drive y notificaciones: El inicio de sesión con Google ya funciona como corresponde. Además, el permiso de notificaciones se solicita al crear un evento con avisos o aparece un aviso en Ajustes si ya lo concediste en el sistema.\n\nMás comodidad al crear y editar: Incorporamos el idioma portugués, limitamos la escala de texto del sistema para proteger el diseño, dejamos la vista previa fija mientras bajás, reordenamos las opciones en secciones y añadimos barra invertida y ocultado de etiquetas.\n\nCompartir e importar: Ahora podés duplicar eventos, importar calendarios .ics, elegir más estilos para las imágenes compartidas y enviar códigos de evento (requiere versión 1.3.0 o superior).\n\nRendimiento y orden: Sumamos modo ahorro de batería, ordenamiento por posición o A–Z (además de arrastrar) y preguntas frecuentes actualizadas.",
+      "image": "https://raw.githubusercontent.com/choxypop/kumocount/main/img/news-kumocount-1-3-0-google-drive-listo-y-mas-mxwr6lyh.png",
+      "publishedAt": "2026-12-21T01:03:00-03:00",
+      "pinned": true,
       "cta": {
         "label": "Visitar sitio",
         "url": "https://kumocount.choxypop.com/"
