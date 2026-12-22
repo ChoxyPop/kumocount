@@ -1,6 +1,6 @@
 {
   "version": "1.4.0",
-  "updatedAt": "2026-12-22T19:31:17-03:00",
+  "updatedAt": "2026-12-22T19:32:09-03:00",
   "posts": [
     {
       "id": "kumocount-google-signin-notice",
@@ -70,7 +70,7 @@
       "summary": "Menos pantallazos, más control al importar TXT/Drive, compartir múltiple, repetición mensual fija y vista previa de widgets.",
       "body": "¡Ya está lista la actualización 1.4.0 de KumoCount!\n\n• Adiós al pantallazo oscuro: corregimos el parpadeo entre el splash y la carga en modo oscuro al abrir la app por primera vez.\n• Sesión de Google más cómoda: ahora se mantiene por 1 hora al cerrar la app (pensada para sincronizar entre dispositivos sin depender del .txt). Cuando venza, te avisaremos que la sincronización automática quedó pausada para que vuelvas a iniciar sesión.\n• Importación .txt a tu medida (1.4.0+): marcá uno, varios o todos los bloques (eventos, ajustes de evento por defecto y ajustes de la app). En Google Drive sigue siendo directa, pero si la app no tiene datos previos importa lo de tu copia anterior.\n• Compartir varios eventos: ahora podés exportar más de un evento desde Ajustes y el lector de códigos detecta mejor lo que pegás, incluso si viene con texto extra.\n• Repetición por día fijo del mes: ideal para fechas como el Día de la Madre o Acción de Gracias.\n• Adelanto de widgets: sumamos un botón en Ajustes marcado como \"Próximamente\" con vista previa para que veas cómo se van a ver.",
       "image": "https://raw.githubusercontent.com/choxypop/kumocount/main/img/news-kumocount-1-4-0-importacion-selectiva-y-mas-mxy0ydyn.png",
-      "publishedAt": "2026-12-21T22:25:00-03:00",
+      "publishedAt": "2026-12-21T22:30:00-03:00",
       "pinned": true,
       "cta": {
         "label": "Actualizar app",
