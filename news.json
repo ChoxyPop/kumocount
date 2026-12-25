@@ -1,16 +1,15 @@
 {
   "version": "1.5.0",
-  "updatedAt": "2026-12-25T12:40:24-03:00",
+  "updatedAt": "2026-12-25T12:49:12-03:00",
   "pages": 1,
   "posts": [
     {
       "id": "kumocount-1-5-0-llega-kumo-y-novedades",
       "type": "update",
-      "cat": "update",
       "badge": "Actualización",
-      "title": "KumoCount 1.5.0: llega Kumo y novedades",
-      "summary": "Nuestro regalo de Navidad: Kumo como guía y tutorial de eventos, decoraciones de temporada, noticias con filtros, Acerca de y mejoras de estabilidad.",
-      "body": "¡Feliz Navidad! 🎄✨ Hoy llega KumoCount 1.5.0, y el mejor regalo de esta versión es el debut de **Kumo**, la mascota de la app, que ahora funciona como un guía y asistente súper claro y divertido en toda la experiencia.\n\n¿Qué trae este lanzamiento?\n• Kumo en acción: te recibe en la bienvenida, te acompaña en un tutorial para crear eventos (ideal para no olvidarte de activar el aviso al momento ni los permisos de notificación, y podés repetirlo cuando quieras desde Ajustes con \"Tutorial con Kumo\") y reemplaza los avisos naranjas clásicos.\n\n• Espiritu navideño: decoraciones automáticas de temporada (nieve y detalles festivos) que podés apagar desde Ajustes.\n\n• Noticias más cómodas: paginado de 10 posts por página, filtros por etiquetas (avisos, actualizaciones o apps nuevas) y carga fluida de arriba a abajo.\n\n• Ajustes y soporte: nuevo apartado \"Acerca de\" con datos de la app/dispositivo para soporte y licencias.\n\n• Detalles que suman: volvió el idioma portugués, renovamos la paleta de colores, sumamos SVG de Fluent Emoji para \"¡Llegó!\", agregamos el aviso de duración de sesión de Google (1 hora), cambiamos el flash de carga al compartir imagen por un spinner, dejamos más a mano guardar/restaurar estilos en el editor y quitamos el botón de pegar al importar por seguridad.\n\n¡Gracias por acompañarme este año y a disfrutar las fiestas! ⏳💚",
+      "title": "KumoCount 1.5.0: llega Kumo",
+      "summary": "Nuestro regalo de Navidad: Kumo como guía y tutorial de eventos, decoraciones de temporada y mucho más.",
+      "body": "¡Feliz Navidad! 🎄✨ Hoy llega KumoCount 1.5.0, y el mejor regalo de esta versión es el debut de Kumo, la mascota de la app, que ahora funciona como un guía y asistente súper claro y divertido en toda la experiencia.\n\n¿Qué trae este lanzamiento?\n• Kumo en acción: te recibe en la bienvenida, te acompaña en un tutorial para crear eventos (ideal para no olvidarte de activar el aviso al momento ni los permisos de notificación, y podés repetirlo cuando quieras desde Ajustes con \"Tutorial con Kumo\") y reemplaza los avisos naranjas clásicos.\n\n• Espiritu navideño: decoraciones automáticas de temporada (nieve y detalles festivos) que podés apagar desde Ajustes.\n\n• Noticias más cómodas: paginado de 10 posts por página, filtros por etiquetas (avisos, actualizaciones o apps nuevas) y carga fluida de arriba a abajo.\n\n• Ajustes y soporte: nuevo apartado \"Acerca de\" con datos de la app/dispositivo para soporte y licencias.\n\n• Detalles que suman: volvió el idioma portugués, renovamos la paleta de colores, sumamos SVG de Fluent Emoji para \"¡Llegó!\", agregamos el aviso de duración de sesión de Google (1 hora), cambiamos el flash de carga al compartir imagen por un spinner, dejamos más a mano guardar/restaurar estilos en el editor y quitamos el botón de pegar al importar por seguridad.\n\n¡Gracias por acompañarme este año y a disfrutar las fiestas! ⏳💚",
       "image": "https://raw.githubusercontent.com/choxypop/kumocount/main/img/news-kumocount-1-5-0-llega-kumo-y-novedades-my34zkb2.png",
       "publishedAt": "2026-12-25T12:11:00-03:00",
       "pinned": true,
