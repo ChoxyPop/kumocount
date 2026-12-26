@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "updatedAt": "2026-12-25T12:49:12-03:00",
+  "version": "1.5.1",
+  "updatedAt": "2026-12-26T01:02:49-03:00",
   "pages": 1,
   "posts": [
     {
@@ -12,7 +12,7 @@
       "body": "¡Feliz Navidad! 🎄✨ Hoy llega KumoCount 1.5.0, y el mejor regalo de esta versión es el debut de Kumo, la mascota de la app, que ahora funciona como un guía y asistente súper claro y divertido en toda la experiencia.\n\n¿Qué trae este lanzamiento?\n• Kumo en acción: te recibe en la bienvenida, te acompaña en un tutorial para crear eventos (ideal para no olvidarte de activar el aviso al momento ni los permisos de notificación, y podés repetirlo cuando quieras desde Ajustes con \"Tutorial con Kumo\") y reemplaza los avisos naranjas clásicos.\n\n• Espiritu navideño: decoraciones automáticas de temporada (nieve y detalles festivos) que podés apagar desde Ajustes.\n\n• Noticias más cómodas: paginado de 10 posts por página, filtros por etiquetas (avisos, actualizaciones o apps nuevas) y carga fluida de arriba a abajo.\n\n• Ajustes y soporte: nuevo apartado \"Acerca de\" con datos de la app/dispositivo para soporte y licencias.\n\n• Detalles que suman: volvió el idioma portugués, renovamos la paleta de colores, sumamos SVG de Fluent Emoji para \"¡Llegó!\", agregamos el aviso de duración de sesión de Google (1 hora), cambiamos el flash de carga al compartir imagen por un spinner, dejamos más a mano guardar/restaurar estilos en el editor y quitamos el botón de pegar al importar por seguridad.\n\n¡Gracias por acompañarme este año y a disfrutar las fiestas! ⏳💚",
       "image": "https://raw.githubusercontent.com/choxypop/kumocount/main/img/news-kumocount-1-5-0-llega-kumo-y-novedades-my34zkb2.png",
       "publishedAt": "2026-12-25T12:11:00-03:00",
-      "pinned": true,
+      "pinned": false,
       "cta": {
         "label": "Actualizar app",
         "url": "https://play.google.com/store/apps/details?id=com.kumocount.app"
@@ -92,6 +92,21 @@
       "cta": {
         "label": "Visitar sitio",
         "url": "https://kumocount.choxypop.com/"
+      }
+    },
+    {
+      "id": "kumocount-1-5-1-correcciones-y-mejoras",
+      "type": "update",
+      "badge": "Parche",
+      "title": "KumoCount 1.5.1: correcciones y mejoras",
+      "summary": "Parche final de pulido: mensajes de Kumo en cola, tutorial más guiado, y mucho más.",
+      "body": "Ya está disponible KumoCount 1.5.1, una actualización de pulido con las correcciones finales para que todo funcione más fluido:\n\n• Tutorial más claro: si en medio del tutorial tocás Ajustes, Novedades, Compartir o las pestañas de orden, Kumo te explica para qué sirve ese botón y te invita a probarlo al terminar.\n\n• Mensajes en cola: ahora los avisos de Kumo esperan su turno en lugar de encimarse o cortarse cuando saltan varios a la vez.\n\n• Mejores márgenes: se ajustó la posición de Kumo y su burbuja de diálogo para que no queden tapados por la barra de notificaciones ni los botones de gesto.\n\n• Confirmación al salir: al tocar \"atrás\" en la pantalla de inicio, Kumo te pregunta si querés cerrar la app para evitar salidas accidentales.\n\n• Botones corregidos: se solucionó el error que impedía ejecutar la acción al mantener presionado y soltar un botón.\n\n• Soporte mejorado: agregamos más detalles útiles en la sección \"Acerca de\" para ayudarte más rápido si nos escribís.\n\n¡Gracias por usar KumoCount! Si encontrás algún detalle o tenés sugerencias, contanos desde Ajustes.",
+      "image": "https://raw.githubusercontent.com/choxypop/kumocount/main/img/news-kumocount-1-5-1-correcciones-my3vqmrx.png",
+      "publishedAt": "2026-12-26T00:46:00-03:00",
+      "pinned": true,
+      "cta": {
+        "label": "Actualizar app",
+        "url": "https://play.google.com/store/apps/details?id=com.kumocount.app"
       }
     }
   ]
